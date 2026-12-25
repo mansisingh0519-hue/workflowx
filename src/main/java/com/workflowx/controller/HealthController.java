@@ -12,6 +12,7 @@ public class HealthController {
     @GetMapping("/api/health")
     public Map<String, String> checkHealth() {
 
+        
         return Map.of(
             "status", "UP",
             "application", "WorkFlowX",
